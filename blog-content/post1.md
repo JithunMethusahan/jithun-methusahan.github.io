@@ -1,6 +1,6 @@
 ---
 title:  Critical Thinking  
-published: Recently 
+published: 20 Aug 2026 
 estimated read time: 3 minutes
 category: Thoughts 
 ---
@@ -13,4 +13,4 @@ There are a lot of competitive programmers and mathematicians or maybe just writ
 
 So I want to get my kid brain back. I think maybe some competitive programming questions will help, or math problems too, just what I know. And even if I am 15, I think I definitely do things with building blocks. Those are the best things to me, maybe not for you. If you are an adult, go with math and CP problems like Codeforces, and for math, Project Euler, a platform which I use.
 
-This was written with my thoughts, not with official records or anything. Maybe I am wrong. So that's it :)"   
+This was written with my thoughts, not with official records or anything. Maybe I am wrong. So that's it :)  
