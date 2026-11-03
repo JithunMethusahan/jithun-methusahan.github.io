@@ -191,6 +191,43 @@
             margin-bottom: 10px;
         }
 
+        .thesis-list {
+            list-style: disc;
+            padding-left: 20px;
+            margin: 18px 0 25px;
+        }
+
+        .thesis-list li {
+            padding-left: 1px;
+            margin-bottom: 17px;
+            font-size: 14px;
+            line-height: 1.42;
+            color: #222;
+        }
+
+        .thesis-list li strong {
+            font-size: 14.5px;
+            font-weight: 700;
+        }
+
+        .thesis-list li em {
+            font-size: 14px;
+        }
+
+        .thesis-venue {
+            color: #e53935;
+        }
+
+        .thesis-list a {
+            color: var(--primary-blue);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .thesis-list a:hover {
+            text-decoration: underline;
+        }
+
         .portfolio-list {
             display: flex;
             flex-direction: column;
@@ -680,41 +717,22 @@
 
             <section id="research" class="content-section">
                 <h3 class="section-title">Research Work</h3>
-                <p>Research on computer vision and efficient language models.</p>
-
-                <h3 class="section-title">Research Projects</h3>
-                <div class="portfolio-list">
-                    <article class="portfolio-item">
-                        <img class="portfolio-thumb" src="assets/image.png" alt="ShadowBoard research project preview" loading="lazy">
-                        <div class="portfolio-copy">
-                            <a class="portfolio-title" href="https://ieeexplore.ieee.org/document/11691445" target="_blank" rel="noopener">ShadowBoard: A Three-Layer Software Framework for Shadow-Robust Hand-Tracking Interactive Whiteboards Using Commodity Webcams</a>
-                            <p>A webcam-based interactive whiteboard designed to work under changing lighting conditions. The system combines YUV-based image preprocessing with MediaPipe hand tracking to support stable, real-time gesture interaction using commodity webcams.</p>
-                            <em>Research project — MERCon 2026</em>
-                            <div class="portfolio-links">
-                                <a href="https://ieeexplore.ieee.org/document/11691445" target="_blank" rel="noopener">[Paper]</a>
-                            </div>
-                            <div class="red-text portfolio-status">MERCon 2026, IEEE — Accepted</div>
-                        </div>
-                    </article>
-
-                    <article class="portfolio-item">
-                        <div class="portfolio-thumb research-visual positional-thumb" role="img" aria-label="Positional retrieval research illustration">
-                            <div class="context-bars"><span></span><span></span><span></span><span></span><span></span></div>
-                            <div class="context-labels"><b>START</b><b>MIDDLE</b><b>END</b></div>
-                        </div>
-                        <div class="portfolio-copy">
-                            <a class="portfolio-title" href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval" target="_blank" rel="noopener">Positional Retrieval in Small Language Models</a>
-                            <p>Evaluates how small language models retrieve information from different positions in long contexts. Uses needle-in-a-haystack experiments to study positional retrieval and compare attention architectures, including MHA, GQA, and sliding-window attention.</p>
-                            <em>Research project — GlobalSouthAI @ NeurIPS 2026</em>
-                            <div class="portfolio-links">
-                                <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval" target="_blank" rel="noopener">[Code]</a>
-                                <a href="https://raw.githubusercontent.com/JithunMethusahan/attention-architecture-positional-retrieval/main/Paper/paper_.pdf" target="_blank" rel="noopener">[Paper]</a>
-                                <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval/blob/main/Notebooks/NIAH_Reproduction.ipynb" target="_blank" rel="noopener">[Notebook]</a>
-                            </div>
-                            <div class="red-text portfolio-status">GlobalSouthAI @ NeurIPS 2026 — Accepted</div>
-                        </div>
-                    </article>
-                </div>
+                <ul class="thesis-list">
+                    <li>
+                        <strong>ShadowBoard: A Three-Layer Software Framework for Shadow-Robust Hand-Tracking Interactive Whiteboards Using Commodity Webcams</strong><br>
+                        <u>H.N. Jithun Methusahan</u>, G. V. L. Wickramarathna<br>
+                        <em><span class="thesis-venue">IEEE MERCon 2026</span>, May 2026</em> |
+                        <a href="https://ieeexplore.ieee.org/document/11691445" target="_blank" rel="noopener">Paper</a>
+                    </li>
+                    <li>
+                        <strong>Positional Retrieval in Small Language Models</strong><br>
+                        <u>H.N. Jithun Methusahan</u><br>
+                        <em><span class="thesis-venue">GlobalSouthAI @ NeurIPS 2026</span>, 2026</em> |
+                        <a href="https://raw.githubusercontent.com/JithunMethusahan/attention-architecture-positional-retrieval/main/Paper/paper_.pdf" target="_blank" rel="noopener">PDF</a> |
+                        <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval" target="_blank" rel="noopener">Code</a> |
+                        <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval/blob/main/Notebooks/NIAH_Reproduction.ipynb" target="_blank" rel="noopener">Notebook</a>
+                    </li>
+                </ul>
             </section>
 
             <section id="projects" class="content-section">
