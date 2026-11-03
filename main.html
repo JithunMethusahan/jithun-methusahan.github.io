@@ -191,6 +191,124 @@
             margin-bottom: 10px;
         }
 
+        .portfolio-list {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin: 18px 0 30px;
+        }
+
+        .portfolio-item {
+            display: grid;
+            grid-template-columns: 184px minmax(0, 1fr);
+            gap: 16px;
+            align-items: start;
+        }
+
+        .portfolio-thumb {
+            width: 184px;
+            height: 112px;
+            object-fit: cover;
+            object-position: center;
+            border: 2px solid #dedede;
+            border-radius: 10px;
+            padding: 3px;
+            background: #fff;
+            box-shadow: 0 0 3px rgba(0,0,0,.16);
+        }
+
+        .portfolio-copy { min-width: 0; }
+
+        .portfolio-title {
+            display: inline-block;
+            color: var(--primary-blue);
+            font-size: 19px;
+            line-height: 1.25;
+            font-weight: 700;
+            margin: 3px 0 7px;
+            text-decoration: none;
+        }
+
+        .portfolio-copy p {
+            margin: 0 0 3px;
+            text-align: left;
+            font-size: 14px;
+            line-height: 1.45;
+        }
+
+        .portfolio-copy em {
+            display: block;
+            font-size: 14px;
+            margin: 1px 0 2px;
+        }
+
+        .portfolio-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 8px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .portfolio-status {
+            font-size: 12px;
+            margin-top: 3px;
+        }
+
+        .project-visual-thumb {
+            display: flex;
+            position: relative;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            overflow: hidden;
+            background: #f4f6f8;
+            color: #263747;
+        }
+
+        .pip-thumb strong {
+            font-family: 'EB Garamond', serif;
+            font-size: 25px;
+            border: 1px solid #d7dfe5;
+            border-radius: 5px;
+            padding: 5px 8px;
+            background: white;
+        }
+
+        .pip-thumb > span { color: var(--primary-blue); font-size: 20px; }
+
+        .project-visual-thumb small {
+            position: absolute;
+            bottom: 8px;
+            font-size: 8px;
+            letter-spacing: 1px;
+            color: #64717d;
+            font-weight: 700;
+        }
+
+        .roadmap-thumb { background: #f3f5f2; }
+        .roadmap-thumb div { display: flex; align-items: center; gap: 5px; }
+        .roadmap-thumb div span {
+            padding: 6px 7px;
+            background: #fff;
+            border: 1px solid #cbd9d0;
+            border-radius: 4px;
+            color: #315b4c;
+            font-size: 10px;
+            font-weight: 700;
+        }
+        .roadmap-thumb div i { width: 10px; height: 1px; background: #8aa99b; }
+
+        .positional-thumb { flex-direction: column; background: #f3f6fa; }
+        .context-bars { display: flex; gap: 5px; height: 55px; align-items: end; }
+        .context-bars span { width: 18px; border: 1px solid #7da5c7; background: #dceaf5; border-radius: 3px 3px 0 0; }
+        .context-bars span:nth-child(1) { height: 30px; }
+        .context-bars span:nth-child(2) { height: 45px; }
+        .context-bars span:nth-child(3) { height: 20px; background: #f5d7a5; border-color: #c99d59; }
+        .context-bars span:nth-child(4) { height: 43px; }
+        .context-bars span:nth-child(5) { height: 30px; }
+        .context-labels { display: flex; gap: 12px; font-size: 8px; letter-spacing: .5px; color: #617487; }
+
         .project-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -494,6 +612,9 @@
             main { padding-left: 0; }
             .blog-shell { grid-template-columns: 1fr; }
             .project-grid { grid-template-columns: 1fr; }
+            .portfolio-item { grid-template-columns: 132px minmax(0, 1fr); gap: 12px; }
+            .portfolio-thumb { width: 132px; height: 92px; }
+            .portfolio-title { font-size: 17px; }
         }
     </style>
 </head>
@@ -559,95 +680,84 @@
 
             <section id="research" class="content-section">
                 <h3 class="section-title">Research Work</h3>
-                <p>Currently working with lecturer Gayani Wickramarathna, Madam.</p>
-                <ul class="research-list">
-                    <li>
-                        <strong style="font-size: 15px; color: #000; display: block; margin-bottom: 2px;">
-                            ShadowBoard: A Three-Layer Software Framework for Shadow-Robust Hand-Tracking Interactive Whiteboards Using Commodity Webcams
-                        <div style="color: #383838; margin-bottom: 3px;">
-                            <u><strong>H.N.Jithun Methusahan</strong></u>, H.K.G.V.L. Wickramarathna
+                <p>Research on computer vision and efficient language models.</p>
+
+                <h3 class="section-title">Research Projects</h3>
+                <div class="portfolio-list">
+                    <article class="portfolio-item">
+                        <img class="portfolio-thumb" src="assets/image.png" alt="ShadowBoard research project preview" loading="lazy">
+                        <div class="portfolio-copy">
+                            <a class="portfolio-title" href="https://ieeexplore.ieee.org/document/11691445" target="_blank" rel="noopener">ShadowBoard: A Three-Layer Software Framework for Shadow-Robust Hand-Tracking Interactive Whiteboards Using Commodity Webcams</a>
+                            <p>A webcam-based interactive whiteboard designed to work under changing lighting conditions. The system combines YUV-based image preprocessing with MediaPipe hand tracking to support stable, real-time gesture interaction using commodity webcams.</p>
+                            <em>Research project — MERCon 2026</em>
+                            <div class="portfolio-links">
+                                <a href="https://ieeexplore.ieee.org/document/11691445" target="_blank" rel="noopener">[Paper]</a>
+                            </div>
+                            <div class="red-text portfolio-status">MERCon 2026, IEEE — Accepted</div>
                         </div>
-                        <div clastyle="font-size: 13.5px; margin-bottom: 3px;">
-                            <a href="https://ieeexplore.ieee.org/document/11691445" target="_blank">Link</a>
+                    </article>
+
+                    <article class="portfolio-item">
+                        <div class="portfolio-thumb research-visual positional-thumb" role="img" aria-label="Positional retrieval research illustration">
+                            <div class="context-bars"><span></span><span></span><span></span><span></span><span></span></div>
+                            <div class="context-labels"><b>START</b><b>MIDDLE</b><b>END</b></div>
                         </div>
-                        <div class="red-text" style="font-size: 13px; margin-top: 2px;">
-                            MERCon 2026, IEEE Accepted — May 2026
+                        <div class="portfolio-copy">
+                            <a class="portfolio-title" href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval" target="_blank" rel="noopener">Positional Retrieval in Small Language Models</a>
+                            <p>Evaluates how small language models retrieve information from different positions in long contexts. Uses needle-in-a-haystack experiments to study positional retrieval and compare attention architectures, including MHA, GQA, and sliding-window attention.</p>
+                            <em>Research project — GlobalSouthAI @ NeurIPS 2026</em>
+                            <div class="portfolio-links">
+                                <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval" target="_blank" rel="noopener">[Code]</a>
+                                <a href="https://raw.githubusercontent.com/JithunMethusahan/attention-architecture-positional-retrieval/main/Paper/paper_.pdf" target="_blank" rel="noopener">[Paper]</a>
+                                <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval/blob/main/Notebooks/NIAH_Reproduction.ipynb" target="_blank" rel="noopener">[Notebook]</a>
+                            </div>
+                            <div class="red-text portfolio-status">GlobalSouthAI @ NeurIPS 2026 — Accepted</div>
                         </div>
-                    </li>
-                    <li>
-                        <strong style="font-size: 15px; color: #000; display: block; margin-bottom: 2px;">
-                            Positional Retrieval in Small Language Models
-                        </strong>
-                        <div style="color: #383838; margin-bottom: 3px;">
-                            <u><strong>H.N. Jithun Methusahan</strong></u>
-                        </div>
-                        <p style="margin: 5px 0 8px; text-align: left;">
-                            An evaluation of how small language models retrieve information from different positions in long contexts. The study uses needle-in-a-haystack experiments to compare retrieval across context depth, context length, and attention architectures including MHA, GQA, and sliding-window attention.
-                        </p>
-                        <div class="project-links">
-                            <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval" target="_blank" rel="noopener">Repository</a>
-                            <a href="https://raw.githubusercontent.com/JithunMethusahan/attention-architecture-positional-retrieval/main/Paper/paper_.pdf" target="_blank" rel="noopener">Paper PDF</a>
-                            <a href="https://github.com/JithunMethusahan/attention-architecture-positional-retrieval/blob/main/Notebooks/NIAH_Reproduction.ipynb" target="_blank" rel="noopener">Reproduction Notebook</a>
-                        </div>
-                        <div class="red-text" style="font-size: 13px; margin-top: 5px;">
-                            GlobalSouthAI @ NeurIPS 2026 — Accepted
-                        </div>
-                    </li>
-                </ul>
+                    </article>
+                </div>
             </section>
 
             <section id="projects" class="content-section">
-                <h3 class="section-title">Selected Projects</h3>
-                <p>
-                    A selection of software tools and learning resources I have built, focused on practical AI, developer tooling, and making technical learning easier to access.
-                </p>
-
-                <div class="project-grid">
-                    <article class="project-card">
-                        <img class="project-image" src="https://github.com/user-attachments/assets/53bef881-f9b5-4f39-88e9-6e1540335ec4" alt="AI-Kit chatbot widget preview" loading="lazy">
-                        <div class="project-card-body">
-                            <div class="project-kicker">WEB / GENERATIVE AI</div>
-                            <h4>AI-Kit — Embeddable AI Chatbot</h4>
-                            <p>A plug-and-play chatbot widget that can be added to a website with a single script. It supports customizable branding, multiple models through OpenRouter, and retrieval-augmented generation (RAG) using a custom knowledge base.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/JithunMethusahan/AI-Kit" target="_blank" rel="noopener">Repository</a>
-                                <a href="https://jithunmethusahan.github.io/AI-Kit-Docs/" target="_blank" rel="noopener">Documentation</a>
+                <h3 class="section-title">Projects</h3>
+                <div class="portfolio-list">
+                    <article class="portfolio-item">
+                        <img class="portfolio-thumb" src="https://github.com/user-attachments/assets/53bef881-f9b5-4f39-88e9-6e1540335ec4" alt="AI-Kit chatbot widget preview" loading="lazy">
+                        <div class="portfolio-copy">
+                            <a class="portfolio-title" href="https://github.com/JithunMethusahan/AI-Kit" target="_blank" rel="noopener">AI-Kit</a>
+                            <p>Built a plug-and-play AI chatbot widget that can be integrated into a website with a single script. Supports customizable appearance, multiple models through OpenRouter, and retrieval-augmented generation using a custom knowledge base.</p>
+                            <div class="portfolio-links">
+                                <a href="https://github.com/JithunMethusahan/AI-Kit" target="_blank" rel="noopener">[Code]</a>
+                                <a href="https://jithunmethusahan.github.io/AI-Kit-Docs/" target="_blank" rel="noopener">[Documentation]</a>
                             </div>
                         </div>
                     </article>
 
-                    <article class="project-card">
-                        <div class="project-visual pip-visual" role="img" aria-label="pip-clean Python dependency cleanup illustration">
-                            <span>pip</span><span class="visual-arrow">→</span><span>clean</span>
-                            <small>DEPENDENCY ANALYSIS</small>
+                    <article class="portfolio-item">
+                        <div class="portfolio-thumb project-visual-thumb pip-thumb" role="img" aria-label="pip-clean dependency cleanup visual">
+                            <strong>pip</strong><span>→</span><strong>clean</strong>
+                            <small>PYTHON DEPENDENCY TOOL</small>
                         </div>
-                        <div class="project-card-body">
-                            <div class="project-kicker">PYTHON / DEVELOPER TOOLING</div>
-                            <h4>pip-clean — Python Dependency Cleaner</h4>
-                            <p>A lightweight Python utility that scans a project’s imports with the built-in Abstract Syntax Tree (AST), compares them with installed packages, and identifies unused dependencies. It asks for confirmation before removing packages.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/JithunMethusahan/pip-clean" target="_blank" rel="noopener">Repository</a>
-                                <a href="https://github.com/JithunMethusahan/pip-clean#quick-start" target="_blank" rel="noopener">Installation</a>
+                        <div class="portfolio-copy">
+                            <a class="portfolio-title" href="https://github.com/JithunMethusahan/pip-clean" target="_blank" rel="noopener">pip-clean</a>
+                            <p>A lightweight Python utility that uses the built-in Abstract Syntax Tree (AST) parser to compare imports in a codebase with installed packages, identify unused dependencies, and offer interactive cleanup.</p>
+                            <div class="portfolio-links">
+                                <a href="https://github.com/JithunMethusahan/pip-clean" target="_blank" rel="noopener">[Code]</a>
+                                <a href="https://github.com/JithunMethusahan/pip-clean#quick-start" target="_blank" rel="noopener">[Installation]</a>
                             </div>
                         </div>
                     </article>
 
-                    <article class="project-card">
-                        <div class="project-visual roadmap-visual" role="img" aria-label="IOAI learning roadmap illustration">
-                            <span class="roadmap-node">Python</span>
-                            <span class="roadmap-line"></span>
-                            <span class="roadmap-node">ML</span>
-                            <span class="roadmap-line"></span>
-                            <span class="roadmap-node">AI</span>
+                    <article class="portfolio-item">
+                        <div class="portfolio-thumb project-visual-thumb roadmap-thumb" role="img" aria-label="IOAI resource roadmap visual">
+                            <div><span>Python</span><i></i><span>ML</span><i></i><span>AI</span></div>
                             <small>LEARN • PRACTICE • COMPETE</small>
                         </div>
-                        <div class="project-card-body">
-                            <div class="project-kicker">EDUCATION / OPEN SOURCE</div>
-                            <h4>IOAI Resource Roadmap</h4>
-                            <p>A curated learning path for students preparing for the International Olympiad in Artificial Intelligence. It organizes resources from Python foundations to advanced AI topics, with learning levels and past contest problems for practice.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/JithunMethusahan/A-Reosource-Map-for-IOAI" target="_blank" rel="noopener">Original Repository</a>
-                                <a href="https://github.com/JithunMethusahan/AICC-Resources" target="_blank" rel="noopener">Updated Resource Project</a>
+                        <div class="portfolio-copy">
+                            <a class="portfolio-title" href="https://github.com/JithunMethusahan/AICC-Resources" target="_blank" rel="noopener">IOAI Resource Roadmap</a>
+                            <p>Created and expanded a structured resource map for students preparing for the International Olympiad in Artificial Intelligence, organizing learning materials from programming foundations to machine learning and advanced AI topics.</p>
+                            <div class="portfolio-links">
+                                <a href="https://github.com/JithunMethusahan/A-Reosource-Map-for-IOAI" target="_blank" rel="noopener">[Original Code]</a>
+                                <a href="https://github.com/JithunMethusahan/AICC-Resources" target="_blank" rel="noopener">[Updated Project]</a>
                             </div>
                         </div>
                     </article>
