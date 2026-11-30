@@ -1123,7 +1123,13 @@
             }
         }
 
-        document.addEventListener('DOMContentLoaded', loadBlogPosts);
+        document.addEventListener('DOMContentLoaded', () => {
+            const requestedSection = window.location.hash.slice(1);
+            if (['home', 'research', 'projects', 'blog'].includes(requestedSection)) {
+                showPage(requestedSection);
+            }
+            loadBlogPosts();
+        });
     </script>
 </body>
 </html>
