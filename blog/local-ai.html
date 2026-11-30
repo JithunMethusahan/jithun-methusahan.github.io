@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local AI: Running Open-Weight Models on Your Own Hardware | Jithun Methusahan</title>
+<meta name="description" content="An introduction to local AI inference, open-weight model families, and privacy considerations when running models on personal hardware.">
+<link rel="canonical" href="https://jithunmethusahan.vercel.app/blog/local-ai.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jithun Methusahan">
+<meta property="og:title" content="Local AI: Running Open-Weight Models on Your Own Hardware | Jithun Methusahan">
+<meta property="og:description" content="An introduction to local AI inference, open-weight model families, and privacy considerations when running models on personal hardware.">
+<meta property="og:url" content="https://jithunmethusahan.vercel.app/blog/local-ai.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Local AI: Running Open-Weight Models on Your Own Hardware | Jithun Methusahan">
+<meta name="twitter:description" content="An introduction to local AI inference, open-weight model families, and privacy considerations when running models on personal hardware.">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Local AI: Running Open-Weight Models on Your Own Hardware",
+  "description": "An introduction to local AI inference, open-weight model families, and privacy considerations when running models on personal hardware.",
+  "datePublished": "2026-07-11",
+  "dateModified": "2026-07-11",
+  "author": {
+    "@type": "Person",
+    "name": "Jithun Methusahan",
+    "url": "https://jithunmethusahan.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jithun Methusahan"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jithunmethusahan.vercel.app/blog/local-ai.html"
+  },
+  "inLanguage": "en"
+}</script>
+
+    <style>
+      :root{color-scheme:light;--blue:#0070c0;--ink:#171717;--muted:#5f6872;--line:#e7e7e7}
+      *{box-sizing:border-box}body{margin:0;padding:48px 24px;font:16px/1.7 Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+      main{max-width:780px;margin:0 auto}a{color:var(--blue);font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+      .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:700}
+      h1{font-size:clamp(30px,5vw,44px);line-height:1.12;letter-spacing:-.035em;margin:12px 0 16px}
+      h2{font-size:23px;line-height:1.25;margin:32px 0 10px}p,li{max-width:72ch}p{margin:0 0 18px}
+      .meta{font-size:13px;color:var(--muted);margin-bottom:30px}.back{display:inline-block;margin-bottom:30px}
+      .site-footer{border-top:1px solid var(--line);margin-top:52px;padding-top:20px;font-size:14px;color:var(--muted)}
+      ul{padding-left:24px}li{margin:8px 0}
+      @media(max-width:600px){body{padding:28px 18px}}
+    </style>
+</head>
+<body><main>
+<a class="back" href="/blog/">← All articles</a>
+<div class="eyebrow">Local AI</div>
+<article>
+<h1>Local AI: Running Open-Weight Models on Your Own Hardware</h1>
+<div class="meta">By <a href="/">Jithun Methusahan</a> · <time datetime="2026-07-11">2026-07-11</time></div>
+<p>Running AI models locally means executing a model directly on your own computer instead of sending every prompt to a hosted inference API. Tools such as <a href="https://ollama.com/">Ollama</a> and <a href="https://lmstudio.ai/">LM Studio</a> make it easier to download and run open-weight models.</p>
+<p>Local execution can reduce the need to send prompts to a third-party model API, but it does not automatically guarantee total privacy. Applications may still use telemetry or network services, so review the software configuration and network behavior when privacy matters.</p>
+<h2>Examples of open-weight model families</h2>
+<ul>
+<li><strong>Qwen:</strong> A family of models with options for different parameter sizes and use cases, including coding and multilingual tasks.</li>
+<li><strong>Gemma:</strong> Google's family of open models, with model variants and capabilities that differ by release.</li>
+<li><strong>Llama:</strong> Meta's model family with a broad ecosystem of community tools and fine-tunes.</li>
+</ul>
+<p>Model size, quantization, memory requirements, hardware acceleration, and the specific model license all affect whether a model is suitable for a device or project. Check the license for the exact model checkpoint before using it commercially.</p>
+<p>Related: explore my <a href="/#research">research on positional retrieval in small language models</a> and <a href="/#projects">software projects</a>.</p>
+<h2>Tools for local inference</h2>
+<ul>
+<li><a href="https://ollama.com/">Ollama</a> provides a command-line workflow and local model service.</li>
+<li><a href="https://lmstudio.ai/">LM Studio</a> provides a desktop interface for discovering and running compatible models.</li>
+</ul>
+<p>The best model depends on your available RAM or VRAM, the task, and acceptable latency. Start with a smaller quantized model and measure its performance on your own hardware.</p>
+</article>
+<footer class="site-footer"><a href="/">Jithun Methusahan</a> · Research, software projects, and writing.</footer>
+</main></body></html>

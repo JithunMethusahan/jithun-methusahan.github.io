@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /blog-content.md
+Disallow: /blog-content/
+
+Sitemap: https://jithunmethusahan.vercel.app/sitemap.xml

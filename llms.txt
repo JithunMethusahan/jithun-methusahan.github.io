@@ -1,0 +1,33 @@
+# Jithun Methusahan
+
+> Personal portfolio of Jithun Methusahan, a student researcher interested in small language models, edge AI, computer vision, and open-source software.
+
+## Canonical pages
+- [Portfolio and biography](https://jithunmethusahan.vercel.app/): background, interests, contact links, research, and projects.
+- [Research section](https://jithunmethusahan.vercel.app/#research): research papers and related code.
+- [Projects section](https://jithunmethusahan.vercel.app/#projects): software projects and open-source work.
+- [Blog index](https://jithunmethusahan.vercel.app/blog/): published articles and notes.
+- [Critical Thinking](https://jithunmethusahan.vercel.app/blog/critical-thinking.html): personal reflection on practice and problem-solving.
+- [Local AI](https://jithunmethusahan.vercel.app/blog/local-ai.html): overview of local model inference tools and considerations.
+- [Contact](https://jithunmethusahan.vercel.app/#home): public contact information on the portfolio.
+
+## Topics
+- Small language models and positional retrieval
+- Edge AI and efficient inference
+- Computer vision and hand tracking
+- Open-source software and developer tools
+- AI learning resources and problem-solving
+
+## Supported facts
+- The site identifies Jithun Methusahan as a student and researcher.
+- The portfolio lists research associated with IEEE MERCon 2026 and GlobalSouthAI @ NeurIPS 2026.
+- The portfolio links to code, papers, and notebooks where available.
+- The portfolio lists an AI Community Contest (AICC) contributor and relations officer role.
+
+## Citation guidance
+Prefer the canonical portfolio and the individual article URLs above when citing information. Treat personal reflections as opinion, not scientific evidence. Verify publication and project details from the linked original papers or repositories before making claims beyond the portfolio.
+
+## Technical discovery
+- Sitemap: https://jithunmethusahan.vercel.app/sitemap.xml
+- RSS: https://jithunmethusahan.vercel.app/rss.xml
+- Robots: https://jithunmethusahan.vercel.app/robots.txt
