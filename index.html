@@ -3,7 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jithun Methusahan</title>
+    <title>Jithun Methusahan | AI Research &amp; Open-Source Projects</title>
+    <meta name="description" content="Jithun Methusahan is a student researcher interested in small language models, edge AI, and computer vision. Explore research, projects, and writing.">
+    <link rel="canonical" href="https://jithunmethusahan.vercel.app/">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jithun Methusahan">
+    <meta property="og:title" content="Jithun Methusahan | AI Research &amp; Open-Source Projects">
+    <meta property="og:description" content="Student researcher interested in small language models, edge AI, and computer vision. Explore research, projects, and writing.">
+    <meta property="og:url" content="https://jithunmethusahan.vercel.app/">
+    <meta property="og:image" content="https://jithunmethusahan.vercel.app/assets/IMG-20260627-WA0019.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jithun Methusahan | AI Research &amp; Open-Source Projects">
+    <meta name="twitter:description" content="Student researcher interested in small language models, edge AI, and computer vision.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://jithunmethusahan.vercel.app/#person",
+          "name": "Jithun Methusahan",
+          "url": "https://jithunmethusahan.vercel.app/",
+          "image": "https://jithunmethusahan.vercel.app/assets/IMG-20260627-WA0019.jpg",
+          "jobTitle": "Student researcher",
+          "description": "Student researcher interested in small language models, edge AI, computer vision, and machine learning.",
+          "email": "mailto:work.jithun@gmail.com",
+          "sameAs": ["https://github.com/JithunMethusahan", "https://www.linkedin.com/in/jithunmethusahan/"],
+          "knowsAbout": ["Small language models", "Edge artificial intelligence", "Computer vision", "Machine learning", "Open-source software"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jithunmethusahan.vercel.app/#website",
+          "url": "https://jithunmethusahan.vercel.app/",
+          "name": "Jithun Methusahan",
+          "description": "Personal research and software portfolio of Jithun Methusahan.",
+          "inLanguage": "en",
+          "publisher": {"@id": "https://jithunmethusahan.vercel.app/#person"}
+        }
+      ]
+    }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -468,6 +509,13 @@
             white-space: nowrap;
         }
 
+        .page-heading {
+            color: #111; font-size: 27px; line-height: 1.2;
+            letter-spacing: -0.6px; margin: 0 0 20px;
+        }
+        .blog-intro { margin: 0 0 18px; }
+        .blog-intro ul { padding-left: 20px; margin: 8px 0 18px; }
+        .blog-intro li { margin: 5px 0; }
         .contact-header {
             border-bottom: 2px solid #222;
             padding-bottom: 4px;
@@ -662,14 +710,14 @@
 
             <nav>
                 <ul>
-                    <li><a onclick="showPage('home')" id="link-home" class="nav-link active">Bio</a></li>
-                    <li><a onclick="showPage('research')" id="link-research" class="nav-link inactive">Research</a></li>
-                    <li><a onclick="showPage('projects')" id="link-projects" class="nav-link inactive">Projects</a></li>
-                    <li><a onclick="showPage('blog')" id="link-blog" class="nav-link inactive">Blog</a></li>
+                    <li><a href="#home" onclick="showPage('home')" id="link-home" class="nav-link active" aria-controls="home" aria-current="page">Bio</a></li>
+                    <li><a href="#research" onclick="showPage('research')" id="link-research" class="nav-link inactive" aria-controls="research">Research</a></li>
+                    <li><a href="#projects" onclick="showPage('projects')" id="link-projects" class="nav-link inactive" aria-controls="projects">Projects</a></li>
+                    <li><a href="#blog" onclick="showPage('blog')" id="link-blog" class="nav-link inactive" aria-controls="blog">Blog</a></li>
                 </ul>
             </nav>
 
-            <img src="assets/IMG-20260627-WA0019.jpg" alt="Jithun" class="profile-img">
+            <img src="assets/IMG-20260627-WA0019.jpg" alt="Portrait of Jithun Methusahan" class="profile-img" fetchpriority="high" decoding="async">
 
             <div class="sidebar-info">
                 <strong>Student</strong>
@@ -682,7 +730,7 @@
             </div>
 
             <div class="school-logo-section">
-                <img src="assets/image.png" alt="School Logo" class="school-logo-img">
+                <img src="assets/image.png" alt="Prince of Wales College emblem" class="school-logo-img" loading="lazy" decoding="async">
                 <div class="school-name-text">
                     Prince of Wales<br>College
                 </div>
@@ -704,13 +752,13 @@
 
                 
                
-                <h3 class="section-title">Interests</h3>
+                <h2 class="section-title">Interests</h2>
                 <ul class="research-list">
                     <li><strong>Chess:</strong> I play on <a href="https://lichess.org/" target="_blank" rel="noopener">Lichess</a>, mainly Rapid and Bullet, and practise with chess puzzles. My current playing rating is around 1000.</li>
                     <li><strong>Reading:</strong> I enjoy reading research papers, especially in AI, machine learning, and efficient language models.</li>
                 </ul>
 
-                <h3 class="section-title">Want to Collaborate?</h3>
+                <h2 class="section-title">Want to Collaborate?</h2>
                 <p>
                     If you're interested in working with me, please contact me so we can have a chat.
                     I always love to interact and collaborate with brilliant minds. 
@@ -725,7 +773,7 @@
             </section>
 
             <section id="research" class="content-section">
-                <h3 class="section-title">Research Work</h3>
+                <h2 class="section-title">Research Work</h2>
                 <ul class="thesis-list">
                     <li>
                         <strong>ShadowBoard: A Three-Layer Software Framework for Shadow-Robust Hand-Tracking Interactive Whiteboards Using Commodity Webcams</strong><br>
@@ -745,7 +793,7 @@
             </section>
 
             <section id="projects" class="content-section">
-                <h3 class="section-title">Projects</h3>
+                <h2 class="section-title">Projects</h2>
                 <div class="portfolio-list">
                     <article class="portfolio-item">
                         <img class="portfolio-thumb" src="https://github.com/user-attachments/assets/53bef881-f9b5-4f39-88e9-6e1540335ec4" alt="AI-Kit chatbot widget preview" loading="lazy">
@@ -788,7 +836,7 @@
                     </article>
                 </div>
 
-                <h3 class="section-title">Contributions</h3>
+                <h2 class="section-title">Contributions</h2>
                 <ul class="research-list">
                     <li><strong>AppleCoreNet:</strong> Contributed to their sub-module to improve model efficiency.</li>
                     <li><strong>ClickHouse:</strong> Fixed a bug in the query execution architecture.</li>
@@ -798,8 +846,16 @@
             </section>
 
             <section id="blog" class="content-section">
-                <h3 class="section-title">Blog</h3>
+                <h2 class="section-title">Blog</h2>
                 <button class="blog-back-button" id="blog-back-btn">Back to posts</button>
+                <div class="blog-intro">
+                    <p>Read articles about AI, software, and thinking. These pages are available as direct links for readers and search engines.</p>
+                    <ul>
+                        <li><a href="/blog/critical-thinking.html">Critical Thinking</a> — reflections on deliberate practice and problem-solving.</li>
+                        <li><a href="/blog/local-ai.html">Local AI</a> — an introduction to running open-weight models on personal hardware.</li>
+                    </ul>
+                    <p><a href="/blog/">Browse all articles and RSS updates</a>.</p>
+                </div>
                 <div class="blog-shell">
                     <div class="blog-list" id="blog-post-list">
                         <div class="blog-loading">Loading posts…</div>
@@ -833,6 +889,8 @@
             if (activeLink) {
                 activeLink.classList.add('active');
                 activeLink.classList.remove('inactive');
+                navLinks.forEach(link => link.removeAttribute('aria-current'));
+                activeLink.setAttribute('aria-current', 'page');
             }
 
             window.scrollTo(0, 0);
@@ -914,7 +972,7 @@
             article.innerHTML = `
                 ${articleCategory ? `<div class="blog-article-category">${escapeHtml(articleCategory)}</div>` : ''}
                 <div class="blog-article-header">
-                    <h4>${escapeHtml(heading)}</h4>
+                    <h3>${escapeHtml(heading)}</h3>
                     <div class="blog-article-meta">
                         ${articleDate ? `<span>${formatDate(articleDate)}</span>` : ''}
                         ${articleReadTime ? `<span>${escapeHtml(articleReadTime)}</span>` : ''}
