@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Jithun Methusahan — Blog</title>
+<link>https://jithunmethusahan.vercel.app/blog/</link>
+<description>Articles and personal notes about AI, software, and problem-solving.</description>
+<language>en</language>
+<item><title>Critical Thinking</title><link>https://jithunmethusahan.vercel.app/blog/critical-thinking.html</link><guid>https://jithunmethusahan.vercel.app/blog/critical-thinking.html</guid><pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate><description>A personal reflection on deliberate practice, problem-solving, creativity, and learning in the age of AI.</description></item>
+<item><title>Local AI: Running Open-Weight Models on Your Own Hardware</title><link>https://jithunmethusahan.vercel.app/blog/local-ai.html</link><guid>https://jithunmethusahan.vercel.app/blog/local-ai.html</guid><pubDate>Sat, 11 Jul 2026 00:00:00 GMT</pubDate><description>An introduction to local AI inference, open-weight model families, and privacy considerations.</description></item>
+</channel></rss>
