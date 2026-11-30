@@ -61,6 +61,72 @@
             --border-light: #e8e8e8;
         }
 
+        body[data-theme="dark"] {
+            --primary-blue: #75baff;
+            --highlight-orange: #ffad5c;
+            --text-black: #eeeeee;
+            --nav-inactive: #9a9a9a;
+            --bg-white: #111315;
+            --border-light: #303438;
+            color-scheme: dark;
+        }
+
+        body[data-theme="dark"] .name-header,
+        body[data-theme="dark"] .school-name-text,
+        body[data-theme="dark"] .blog-post-item h5,
+        body[data-theme="dark"] .blog-article-header h3,
+        body[data-theme="dark"] .project-card h4 {
+            color: #f2f2f2;
+        }
+
+        body[data-theme="dark"] .project-card,
+        body[data-theme="dark"] .project-card-body {
+            background: #191c1f;
+            border-color: #303438;
+        }
+
+        body[data-theme="dark"] .project-card p,
+        body[data-theme="dark"] .thesis-list li,
+        body[data-theme="dark"] .blog-article p,
+        body[data-theme="dark"] .blog-article ul,
+        body[data-theme="dark"] .blog-article ol {
+            color: #d0d0d0;
+        }
+
+        body[data-theme="dark"] .blog-post-item {
+            border-bottom-color: #303438;
+        }
+
+        body[data-theme="dark"] .portfolio-thumb,
+        body[data-theme="dark"] .project-visual-thumb,
+        body[data-theme="dark"] .project-visual,
+        body[data-theme="dark"] .blog-article pre {
+            background: #202428;
+            border-color: #3a4147;
+            color: #e8e8e8;
+        }
+
+        body[data-theme="dark"] .contact-header {
+            border-bottom-color: #777;
+        }
+
+        .theme-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 22px;
+            padding: 8px 11px;
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            background: transparent;
+            color: var(--text-black);
+            font: 600 12px 'Inter', Arial, sans-serif;
+            cursor: pointer;
+        }
+
+        .theme-toggle:hover { border-color: var(--primary-blue); }
+        .theme-toggle:focus-visible { outline: 2px solid var(--primary-blue); outline-offset: 3px; }
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -718,6 +784,11 @@
                 </ul>
             </nav>
 
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+                <span id="theme-icon" aria-hidden="true">☾</span>
+                <span id="theme-label">Dark mode</span>
+            </button>
+
             <img src="assets/IMG-20260627-WA0019.jpg" alt="Portrait of Jithun Methusahan" class="profile-img" fetchpriority="high" decoding="async">
 
             <div class="sidebar-info">
@@ -771,6 +842,7 @@
                 <p style="margin-top: 15px;">
                     <strong>GitHub:</strong> <a href="https://github.com/JithunMethusahan">JithunMethusahan</a><br>
                     <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jithunmethusahan/">in/jithunmethusahan</a><br>
+                    <strong>Medium:</strong> <a href="https://medium.com/@jithunmethusahan" target="_blank" rel="noopener"> @jithunmethusahan</a><br>
                     <strong>Email:</strong> work.jithun@gmail.com
                 </p>
             </section>
@@ -1111,7 +1183,34 @@
             }
         }
 
+        function setTheme(theme) {
+            const isDark = theme === 'dark';
+            document.body.dataset.theme = isDark ? 'dark' : 'light';
+            const button = document.getElementById('theme-toggle');
+            const icon = document.getElementById('theme-icon');
+            const label = document.getElementById('theme-label');
+            if (button && icon && label) {
+                icon.textContent = isDark ? '☀' : '☾';
+                label.textContent = isDark ? 'Light mode' : 'Dark mode';
+                button.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+                button.setAttribute('aria-pressed', String(isDark));
+            }
+            const themeColor = document.querySelector('meta[name="theme-color"]');
+            if (themeColor) themeColor.setAttribute('content', isDark ? '#111315' : '#ffffff');
+        }
+
+        function toggleTheme() {
+            const nextTheme = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
+            setTheme(nextTheme);
+            try { localStorage.setItem('portfolio-theme', nextTheme); } catch {}
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
+            let savedTheme = 'light';
+            try { savedTheme = localStorage.getItem('portfolio-theme') || 'light'; } catch {}
+            setTheme(savedTheme);
+            document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
+
             const requestedSection = window.location.hash.slice(1);
             if (['home', 'research', 'projects', 'blog'].includes(requestedSection)) {
                 showPage(requestedSection);
